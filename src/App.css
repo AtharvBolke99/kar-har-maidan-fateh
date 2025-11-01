@@ -1,0 +1,40 @@
+.main-card {
+  padding: 10px;
+  height: 70vh;
+  width: 60%;
+  overflow-y: scroll;
+  position: fixed;
+  right: 10px;
+}
+
+.input-container {
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 400px;
+  height: 60vh;
+}
+.input-task {
+  padding: 15px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+  width: 300px;
+}
+.input-task:focus {
+  outline: none;
+}
+.btn {
+  width: 200px;
+  background-color: black;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 5px;
+  text-align: center;
+  cursor: pointer;
+  margin: 10px 0;
+
+}
