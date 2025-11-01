@@ -4,8 +4,8 @@ import './TaskCard.css'
 function TaskCard({task, Discription}) {
   return (
     <div className="task-card">
-       <h2>{task}</h2>
-       <p>{Discription}</p>
+       <h2 className='title'>{task}</h2>
+       <p className='subtitle'>{Discription}</p>
     </div>
   )
 }

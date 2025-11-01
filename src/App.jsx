@@ -4,12 +4,7 @@ import { useState } from "react";
 import TaskCard from "./TaskCard";
 
 function App() {
-  const [tasks, setTasks] = useState([
-    {
-      title: "task1",
-      Discription: "hello",
-    },
-  ]);
+  const [tasks, setTasks] = useState([]);
   const [newTitle, setNewTitle] = useState("");
   const [newDiscription, setNewDiscription] = useState("");
 
@@ -30,7 +25,7 @@ function App() {
               type="text"
               placeholder="Enter the task"
               className="input-task"
-              value={newTitle.title}
+              value={newTitle}
               onChange={(e) => {
                 setNewTitle(e.target.value);
               }}
@@ -39,7 +34,7 @@ function App() {
               type="text"
               placeholder="enter the discription"
               className="input-task"
-              value={newDiscription.Discription}
+              value={newDiscription}
               onChange={(e) => {
                 setNewDiscription(e.target.value);
               }}
@@ -48,8 +43,9 @@ function App() {
           <button
             className="btn"
             onClick={() => {
-              setTasks([newTitle, newDiscription, ...tasks]);
+              setTasks([{title:newTitle, Discription:newDiscription},...tasks]);
               setNewTitle("");
+              setNewDiscription("");
             }}
           >
             Add Task
